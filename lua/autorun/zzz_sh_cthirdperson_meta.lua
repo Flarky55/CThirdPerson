@@ -119,7 +119,7 @@ if CLIENT then
 		local userID = pUserID(owner)
 
 		if !hiddenPlayers[userID] then
-			self:DrawWorldModel(flags)
+			-- self:DrawWorldModel(flags)
 		end
 	end
 
