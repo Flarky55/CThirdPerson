@@ -17,7 +17,7 @@ local allowed = CreateConVar("sv_thirdperson_allowed", 1, cf)
 local clEnabled = nil
 
 if CLIENT then
-	clEnabled = CreateClientConVar("cl_thirdperson_enable", 1, true, true, "", 0, 1)
+	clEnabled = CreateClientConVar("cl_thirdperson_enable", 0, true, true, "", 0, 1)
 end
 
 local pGetInfoNum = PLAYER.GetInfoNum
